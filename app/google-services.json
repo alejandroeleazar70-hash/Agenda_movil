@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "174845548152",
+    "project_id": "agendamovil-f54d2",
+    "storage_bucket": "agendamovil-f54d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174845548152:android:4ca92d17d6917ab90dbf8d",
+        "android_client_info": {
+          "package_name": "com.example.agenda_movil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCunOajPmBKrhCcsGEKKGflVJZnyciG-uY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
